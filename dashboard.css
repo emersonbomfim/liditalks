@@ -1,0 +1,394 @@
+/* ==========================================
+   DASHBOARD
+   LIDI Talks Comunicação e Network
+========================================== */
+
+.dashboard{
+
+    width:100%;
+
+}
+
+/* Título */
+
+.page-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+.page-title h1{
+
+    font-size:34px;
+
+    color:#1f2937;
+
+    font-weight:600;
+
+}
+
+.page-title p{
+
+    color:#777;
+
+    margin-top:5px;
+
+}
+
+/* Botão */
+
+.btn-primary{
+
+    background:#1565C0;
+
+    color:#FFF;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:15px;
+
+    font-weight:500;
+
+}
+
+.btn-primary:hover{
+
+    background:#0D47A1;
+
+}
+
+/* Cards */
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+}
+
+.dashboard-card{
+
+    background:#FFF;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    border-left:8px solid #1565C0;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.dashboard-card h2{
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+    color:#222;
+
+}
+
+.dashboard-card span{
+
+    color:#666;
+
+    font-size:15px;
+
+}
+
+/* Cores */
+
+.card-blue{
+
+    border-left-color:#1565C0;
+
+}
+
+.card-green{
+
+    border-left-color:#2E7D32;
+
+}
+
+.card-yellow{
+
+    border-left-color:#F9A825;
+
+}
+
+.card-red{
+
+    border-left-color:#D32F2F;
+
+}
+
+.card-purple{
+
+    border-left-color:#6A1B9A;
+
+}
+
+/* Linha inferior */
+
+.dashboard-row{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:25px;
+
+}
+
+/* Painéis */
+
+.panel{
+
+    background:#FFF;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+}
+
+.panel h3{
+
+    margin-bottom:20px;
+
+    color:#333;
+
+}
+
+/* Lista */
+
+.activity-list{
+
+    list-style:none;
+
+}
+
+.activity-list li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:15px 0;
+
+    border-bottom:1px solid #EEE;
+
+}
+
+.activity-list li:last-child{
+
+    border:none;
+
+}
+
+/* Ranking */
+
+.ranking{
+
+    list-style:none;
+
+}
+
+.ranking li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    margin-bottom:10px;
+
+    background:#F8F9FA;
+
+}
+
+.ranking strong{
+
+    color:#1565C0;
+
+}
+
+/* Estatísticas */
+
+.progress{
+
+    width:100%;
+
+    height:10px;
+
+    background:#E9ECEF;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    margin-top:10px;
+
+}
+
+.progress-bar{
+
+    height:10px;
+
+    background:#2E7D32;
+
+}
+
+/* Tabela */
+
+.table-dashboard{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.table-dashboard th{
+
+    background:#1565C0;
+
+    color:white;
+
+    padding:14px;
+
+    text-align:left;
+
+}
+
+.table-dashboard td{
+
+    padding:14px;
+
+    border-bottom:1px solid #EEE;
+
+}
+
+.table-dashboard tr:hover{
+
+    background:#F7F9FC;
+
+}
+
+/* Badges */
+
+.badge{
+
+    padding:6px 12px;
+
+    border-radius:30px;
+
+    color:white;
+
+    font-size:13px;
+
+}
+
+.badge-success{
+
+    background:#2E7D32;
+
+}
+
+.badge-warning{
+
+    background:#F9A825;
+
+}
+
+.badge-danger{
+
+    background:#D32F2F;
+
+}
+
+.badge-primary{
+
+    background:#1565C0;
+
+}
+
+.badge-purple{
+
+    background:#6A1B9A;
+
+}
+
+/* Responsividade */
+
+@media(max-width:992px){
+
+.dashboard-row{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.page-title{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+}
+
+.dashboard-cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.dashboard-card{
+
+    padding:20px;
+
+}
+
+}
